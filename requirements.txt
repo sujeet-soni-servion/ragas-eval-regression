@@ -1,0 +1,15 @@
+python-dotenv
+ragas
+chromadb
+langchain
+langchain-core
+langchain-text-splitters
+langchain-openai
+langchain-community
+langchain-ollama
+langchain-chroma
+openai
+tiktoken
+pandas
+numpy
+datasets
